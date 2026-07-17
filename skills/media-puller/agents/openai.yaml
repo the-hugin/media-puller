@@ -1,0 +1,4 @@
+interface:
+  display_name: "Media Puller"
+  short_description: "Bounded agent-first media acquisition"
+  default_prompt: "Use $media-puller to probe, download, resume, or verify media from a supported public or authorized source."

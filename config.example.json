@@ -1,0 +1,19 @@
+{
+  "state_dir": "D:\\MediaPullerState",
+  "tools": {
+    "tdl": "D:\\Tools\\tdl\\tdl.exe",
+    "instaloader": "D:\\MediaPullerState\\runtime\\python\\Scripts\\instaloader.exe",
+    "gallery-dl": "D:\\MediaPullerState\\runtime\\python\\Scripts\\gallery-dl.exe",
+    "yt-dlp": "D:\\MediaPullerState\\runtime\\python\\Scripts\\yt-dlp.exe"
+  },
+  "expected_versions": {
+    "tdl": "0.20.3",
+    "instaloader": "4.15.2",
+    "gallery-dl": "1.32.6",
+    "yt-dlp": "2026.07.04"
+  },
+  "expected_sha256": {
+    "tdl": "replace-with-the-approved-binary-sha256"
+  },
+  "tdl_namespace": "default"
+}

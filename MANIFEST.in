@@ -1,0 +1,7 @@
+include LICENSE
+include README.md
+include config.example.json
+include media-puller.ps1
+include runtime-requirements.txt
+recursive-include scripts *.py
+recursive-include skills *.md *.yaml

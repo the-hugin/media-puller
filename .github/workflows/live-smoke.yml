@@ -1,0 +1,24 @@
+name: Opt-in public live smoke
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  direct-manifest:
+    runs-on: ubuntu-latest
+    env:
+      MEDIA_PULLER_LIVE_MEDIA_URL: ${{ secrets.MEDIA_PULLER_LIVE_MEDIA_URL }}
+      MEDIA_PULLER_LIVE_FILENAME: ${{ vars.MEDIA_PULLER_LIVE_FILENAME }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Require an operator-provided public media URL
+        shell: bash
+        run: test -n "$MEDIA_PULLER_LIVE_MEDIA_URL"
+      - run: python -m pip install --disable-pip-version-check -e .
+      - run: python -m unittest -v tests.test_live_smoke

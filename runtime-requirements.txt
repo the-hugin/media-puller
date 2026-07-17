@@ -1,0 +1,8 @@
+instaloader==4.15.2
+gallery-dl==1.32.6
+yt-dlp==2026.7.4
+requests==2.34.2
+certifi==2026.6.17
+charset-normalizer==3.4.9
+idna==3.18
+urllib3==2.7.0
